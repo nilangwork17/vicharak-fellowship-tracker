@@ -1,0 +1,8 @@
+{
+  "fellow": "Shreya Veni",
+  "github": "https://github.com/concatenate-this/",
+  "type": "Bug",
+  "title": "Make the uart_led MicroPython example platform-agnostic",
+  "link": "https://github.com/vicharak-in/shrike/pull/152#pullrequestreview-6184174803",
+  "date": "2026-12-04"
+}
