@@ -1,6 +1,6 @@
-# Submissions by Fellow - 2026-12-11 07:27 UTC
+# Submissions by Fellow - 2026-12-11 07:28 UTC
 
-_Total: 80 accepted submissions across 24/69 fellows_
+_Total: 81 accepted submissions across 24/69 fellows_
 
 ## Adeep AG - 3 submission(s), 110 pts
 - [Linkedin] Geto Web IDE — Browser-Based IDE for Shrike-Lite (2026-10-27) - https://www.linkedin.com/posts/adeep-ag-adi132007_vicharak-opensource-embeddedsystems-ugcPost-7520750863313817600-W9P3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFXM3gABgrZ5TwsjS5mNu4jNwJArM95rrHQ - 40 pts - `Adeep_AG_Linkedin_2026-10-27.json`
@@ -121,11 +121,12 @@ _Total: 80 accepted submissions across 24/69 fellows_
 - [PurchaseProof] Vicharak Kit Purchase Proof (2026-10-07) - https://drive.google.com/file/d/15P0vRGSMZeC6cAN4dE6t7xOi2WeBy2j3/view?usp=sharing - 0 pts - `Veer_Kishan_Whabi_PurchaseProof_2026-10-07.json`
 - [X] Vicharak Fellowship Post-1 (2026-10-16) - https://docs.google.com/document/d/1r94aN2mwUiMcJ8wOCVw6MSr8-jLUZ3vR-yG5TSVFDsM/edit?tab=t.0 - 40 pts - `Veer_Kishan_Whabi_X_2026-10-16.json`
 
-## yatharth vishwa - 7 submission(s), 330 pts
+## yatharth vishwa - 8 submission(s), 400 pts
 - [Linkedin] Joining Vicharak fellowship program (2026-10-08) - https://www.linkedin.com/feed/update/urn:li:activity:7513978284406337537/ - 40 pts - `yatharth_vishwa_Linkedin_2026-10-08.json`
 - [Linkedin] ShrikeFi FPGA OTA demo (2026-10-13) - https://www.linkedin.com/feed/update/urn:li:activity:7515066355432345600/ - 40 pts - `yatharth_vishwa_Linkedin_2026-10-13.json`
 - [Linkedin] ShrikeFi lets an AI agent control a stock Android phone (2026-10-28) - https://www.linkedin.com/feed/update/urn:li:activity:7520909884897488896/ - 40 pts - `yatharth_vishwa_Linkedin_2026-10-28.json`
 - [Project] OTA support for ShrikeFi's FPGA (2026-10-13) - https://github.com/yatharthvishwa/ShrikeFi_FPGAOTA - 70 pts - `yatharth_vishwa_Project_2026-10-13.json`
 - [Project] ESP32-AndroidHID-Agent (2026-10-23) - https://github.com/yatharthvishwa/ESP32-AndroidHID-Agent - 70 pts - `yatharth_vishwa_Project_2026-10-23.json`
+- [Project] KFC(kerbal flight computer) showcase (2026-12-08) - https://www.linkedin.com/feed/update/urn:li:activity:7536059758928195584/ - 70 pts - `yatharth_vishwa_Linkedin_2026-12-08.json`
 - [Project] KFC(kerbal flight computer) (2026-12-08) - https://github.com/yatharthvishwa/KFC - 70 pts - `yatharth_vishwa_Project_2026-12-08.json`
 - [PurchaseProof] PurchaseProof (2026-10-03) - https://drive.google.com/file/d/16SCtfxldNgffWbm9B9NtIkQyjrcxq1QA/view?usp=sharing - 0 pts - `yatharth_vishwa_PurchaseProof_2026-10-03.json`

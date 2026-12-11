@@ -1,4 +1,4 @@
-# Fellowship Scores - 2026-12-11 07:27 UTC
+# Fellowship Scores - 2026-12-11 07:28 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
@@ -6,7 +6,7 @@ Threshold: 250 (ELIGIBLE >= 250)
 |---:|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | 1 | 3 | 1 | 3 | 0 | 1 | **440** | ELIGIBLE |
 | 2 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | 1 | 0 | 3 | 4 | 0 | 1 | **440** | ELIGIBLE |
-| 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | 3 | 3 | 0 | 0 | 0 | 0 | **330** | ELIGIBLE |
+| 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | 4 | 3 | 0 | 0 | 0 | 0 | **400** | ELIGIBLE |
 | 4 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | 2 | 0 | 2 | 1 | 0 | 0 | **260** | ELIGIBLE |
 | 5 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | 1 | 0 | 1 | 2 | 0 | 1 | **240** | BELOW |
 | 6 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | 2 | 0 | 1 | 0 | 0 | 2 | **235** | BELOW |

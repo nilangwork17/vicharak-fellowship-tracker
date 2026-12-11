@@ -108,13 +108,13 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-12-11 07:27 UTC - Threshold 250 - 15/69 with points_
+_Updated 2026-12-11 07:28 UTC - Threshold 250 - 15/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
 | 1 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | **440** | ELIGIBLE |
 | 2 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | **440** | ELIGIBLE |
-| 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **330** | ELIGIBLE |
+| 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **400** | ELIGIBLE |
 | 4 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | **260** | ELIGIBLE |
 | 5 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **240** | BELOW |
 | 6 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | **235** | BELOW |
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-12-11 07:27 UTC — 17 approved, 2 in review_
+_Updated 2026-12-11 07:28 UTC — 18 approved, 2 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
@@ -161,6 +161,7 @@ _Updated 2026-12-11 07:27 UTC — 17 approved, 2 in review_
 | Vaibhav Santosh Tiwari | Shrike Melody Box — FPGA Music Player with No CPU | https://github.com/orignalbox/shrike-melody-box |
 | yatharth vishwa | OTA support for ShrikeFi's FPGA | https://github.com/yatharthvishwa/ShrikeFi_FPGAOTA |
 | yatharth vishwa | ESP32-AndroidHID-Agent | https://github.com/yatharthvishwa/ESP32-AndroidHID-Agent |
+| yatharth vishwa | KFC(kerbal flight computer) showcase | https://www.linkedin.com/feed/update/urn:li:activity:7536059758928195584/ |
 | yatharth vishwa | KFC(kerbal flight computer) | https://github.com/yatharthvishwa/KFC |
 
 ### In Review (open PRs)
