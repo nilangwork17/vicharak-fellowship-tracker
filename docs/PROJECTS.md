@@ -11,7 +11,7 @@ gets closed and you score 0 for it.
 > (new peripherals, real-world use, custom toolchain, your own docs) and say so
 > in the PR description.
 
-## 1. Projects already accepted in this program (14)
+## 1. Projects already accepted in this program (15)
 
 | Fellow | Project | Link |
 |---|---|---|
@@ -19,6 +19,7 @@ gets closed and you score 0 for it.
 | Amaan Pathan | Shrike-Fi Three-Phase SPWM Inverter | https://github.com/Amaan9737/shrike-fi-three-phase-spwm-inverter |
 | Ankit raj | Shrike-Fi Enigma — Hardware Cryptographic Enigma Simulation on ESP32 & FPGA | https://github.com/ANKITRA-J/shrikenigma |
 | ANNESTIO PIETY CASTANHA | ShrikeFi 16-bit Multicycle CPU | https://github.com/apcetc/Vicharak_Campus_Fellowship_APC-/tree/main/PROJECT_1 |
+| Nathan Mathews | Signed PicoRV32 Runner - Using EdgeLock Secure | https://github.com/Deagle2/els-runner |
 | Nathan Mathews | Tiny ILA for Shrike | https://github.com/Deagle2/shrike-traces |
 | Revand Pradeep | Shrike-Sentinel | https://docs.google.com/document/d/1DzsEX9RhsuA5Obxm0qkuIky-P2YCXNoWIiYl_c4sDtA/edit?usp=sharing |
 | Rujul Rajeev Rumale | Shrike-TraceRunner: FPGA-Primary PID Line Follower | https://github.com/Rujul-Rumale/Shrike-TraceRunner |
