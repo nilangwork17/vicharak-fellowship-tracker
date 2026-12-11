@@ -108,7 +108,7 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-12-08 12:30 UTC - Threshold 250 - 15/69 with points_
+_Updated 2026-12-11 07:03 UTC - Threshold 250 - 15/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-12-08 12:30 UTC — 14 approved, 2 in review_
+_Updated 2026-12-11 07:03 UTC — 14 approved, 5 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
@@ -163,8 +163,11 @@ _Updated 2026-12-08 12:30 UTC — 14 approved, 2 in review_
 ### In Review (open PRs)
 | Fellow | Project | PR | Opened |
 |---|---|---|---|
-| Arjun A | maunaShrike sEMG based silent speech detection on the ShrikeFi | PR #135 | 2026-12-06 |
+| Ankit raj | Shrike-Print | PR #141 | 2026-12-08 |
+| Arjun A | maunaShrike : sEMG based silent speech detection on the ShrikeFi | PR #144 | 2026-12-08 |
 | Harshit Kumar Sharma | ShrikeGFX-HDL | PR #125 | 2026-11-25 |
+| Nathan Mathews | Signed PicoRV32 Runner | PR #147 | 2026-12-09 |
+| yatharth vishwa | Kerbal flight computer https://github.com/yatharthvishwa/KFC | PR #138 | 2026-12-08 |
 
 Full list + upstream examples: [docs/PROJECTS.md](docs/PROJECTS.md)
 <!-- PROJECTS_END -->

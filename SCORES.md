@@ -1,4 +1,4 @@
-# Fellowship Scores - 2026-12-08 12:30 UTC
+# Fellowship Scores - 2026-12-11 07:03 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
