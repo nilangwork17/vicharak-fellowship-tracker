@@ -385,6 +385,15 @@
       "for_type": ""
     },
     {
+      "type": "Project",
+      "points": 70,
+      "title": "Signed PicoRV32 Runner - Using EdgeLock Secure",
+      "link": "https://github.com/Deagle2/els-runner",
+      "date": "2026-12-10",
+      "file": "Nathan_Mathews_Project_2026-12-10.json",
+      "for_type": ""
+    },
+    {
       "type": "PurchaseProof",
       "points": 0,
       "title": "Purchase proof - Shrike Lite, Order #3967",
