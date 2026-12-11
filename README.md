@@ -108,14 +108,14 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-12-11 07:19 UTC - Threshold 250 - 15/69 with points_
+_Updated 2026-12-11 07:26 UTC - Threshold 250 - 15/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
 | 1 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | **440** | ELIGIBLE |
 | 2 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | **400** | ELIGIBLE |
-| 3 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | **260** | ELIGIBLE |
-| 4 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **260** | ELIGIBLE |
+| 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **330** | ELIGIBLE |
+| 4 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | **260** | ELIGIBLE |
 | 5 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **240** | BELOW |
 | 6 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | **235** | BELOW |
 | 7 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | **210** | BELOW |
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-12-11 07:19 UTC — 16 approved, 3 in review_
+_Updated 2026-12-11 07:26 UTC — 17 approved, 2 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
@@ -161,13 +161,13 @@ _Updated 2026-12-11 07:19 UTC — 16 approved, 3 in review_
 | Vaibhav Santosh Tiwari | Shrike Melody Box — FPGA Music Player with No CPU | https://github.com/orignalbox/shrike-melody-box |
 | yatharth vishwa | OTA support for ShrikeFi's FPGA | https://github.com/yatharthvishwa/ShrikeFi_FPGAOTA |
 | yatharth vishwa | ESP32-AndroidHID-Agent | https://github.com/yatharthvishwa/ESP32-AndroidHID-Agent |
+| yatharth vishwa | KFC(kerbal flight computer) | https://github.com/yatharthvishwa/KFC |
 
 ### In Review (open PRs)
 | Fellow | Project | PR | Opened |
 |---|---|---|---|
 | Ankit raj | Shrike-Print | PR #141 | 2026-12-08 |
 | Arjun A | maunaShrike : sEMG based silent speech detection on the ShrikeFi | PR #144 | 2026-12-08 |
-| yatharth vishwa | Kerbal flight computer https://github.com/yatharthvishwa/KFC | PR #138 | 2026-12-08 |
 
 Full list + upstream examples: [docs/PROJECTS.md](docs/PROJECTS.md)
 <!-- PROJECTS_END -->
