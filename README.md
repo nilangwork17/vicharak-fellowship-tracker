@@ -108,12 +108,12 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-12-11 07:28 UTC - Threshold 250 - 15/69 with points_
+_Updated 2026-12-11 07:30 UTC - Threshold 250 - 15/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
-| 1 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | **440** | ELIGIBLE |
-| 2 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | **440** | ELIGIBLE |
+| 1 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | **510** | ELIGIBLE |
+| 2 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | **440** | ELIGIBLE |
 | 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **400** | ELIGIBLE |
 | 4 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | **260** | ELIGIBLE |
 | 5 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **240** | BELOW |
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-12-11 07:28 UTC — 18 approved, 2 in review_
+_Updated 2026-12-11 07:30 UTC — 19 approved, 1 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
@@ -148,6 +148,7 @@ _Updated 2026-12-11 07:28 UTC — 18 approved, 2 in review_
 | Adeep AG | Geto Web IDE : For Shrike Series board(RP2040 & RP2350) | https://github.com/ADEEP13/IDE |
 | Amaan Pathan | Shrike-Fi Three-Phase SPWM Inverter | https://github.com/Amaan9737/shrike-fi-three-phase-spwm-inverter |
 | Ankit raj | Shrike-Fi Enigma — Hardware Cryptographic Enigma Simulation on ESP32 & FPGA | https://github.com/ANKITRA-J/shrikenigma |
+| Ankit raj | Shrike-Print — ESP32 Wi-Fi & Android USB-C Printing Bridge for USB-Only Printers | https://github.com/ANKITRA-J/shrike-print |
 | ANNESTIO PIETY CASTANHA | ShrikeFi 16-bit Multicycle CPU | https://github.com/apcetc/Vicharak_Campus_Fellowship_APC-/tree/main/PROJECT_1 |
 | Harshit Kumar Sharma | shrike-gfx | https://github.com/harshit2387/ShrikeGFX-HDL/tree/main |
 | Nathan Mathews | Tiny ILA for Shrike | https://github.com/Deagle2/shrike-traces |
@@ -167,7 +168,6 @@ _Updated 2026-12-11 07:28 UTC — 18 approved, 2 in review_
 ### In Review (open PRs)
 | Fellow | Project | PR | Opened |
 |---|---|---|---|
-| Ankit raj | Shrike-Print | PR #141 | 2026-12-08 |
 | Arjun A | maunaShrike : sEMG based silent speech detection on the ShrikeFi | PR #144 | 2026-12-08 |
 
 Full list + upstream examples: [docs/PROJECTS.md](docs/PROJECTS.md)
