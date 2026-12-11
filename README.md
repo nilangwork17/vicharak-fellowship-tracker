@@ -108,15 +108,15 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-12-11 09:21 UTC - Threshold 250 - 16/69 with points_
+_Updated 2026-12-11 09:24 UTC - Threshold 250 - 16/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
 | 1 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | **590** | ELIGIBLE |
 | 2 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | **440** | ELIGIBLE |
 | 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **400** | ELIGIBLE |
-| 4 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | **260** | ELIGIBLE |
-| 5 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **240** | BELOW |
+| 4 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **280** | ELIGIBLE |
+| 5 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | **260** | ELIGIBLE |
 | 6 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | **235** | BELOW |
 | 7 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | **210** | BELOW |
 | 8 | [Rujul Rajeev Rumale](allocations/Rujul_Rajeev_Rumale.md) | @rujul-rumale | YES | **150** | BELOW |
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-12-11 09:21 UTC — 20 approved, 0 in review_
+_Updated 2026-12-11 09:24 UTC — 20 approved, 0 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
