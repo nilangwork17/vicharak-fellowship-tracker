@@ -358,6 +358,16 @@ def main():
             p.unlink()
             print(f"removed orphan allocation: {p.name}")
 
+    # Determine permanent kit status once, from the existing summary CSV (if any).
+    # Fellows who have had PurchaseProof=YES in a previous run get permanent BYO exemption.
+    summary_path = ALLOC_DIR / "summary.csv"
+    permanent_kit = set()
+    if summary_path.exists():
+        with open(summary_path, encoding="utf-8") as f:
+            for row in csv.DictReader(f):
+                if row.get("PurchaseProof") == "YES":
+                    permanent_kit.add(row["Fellow"].strip().lower())
+
     summary_rows = []
     for fkey in sorted(store, key=lambda k: fellows[k].lower()):
         display = fellows[fkey]
@@ -404,10 +414,11 @@ def main():
         # summary
         def cnt(t):
             return len(d.get(t, []))
+        permanent_kit_bool = fkey.lower() in permanent_kit
         summary_rows.append({
             "Fellow": display,
             "Github": gh_display[fkey],
-            "PurchaseProof": "YES" if d.get("PurchaseProof") else "NO",
+            "PurchaseProof": "YES" if d.get("PurchaseProof") else ("PERM" if permanent_kit_bool else "NO"),
             "Github(Project)_count": cnt("Project"),
             "Linkedin_count": cnt("Linkedin"),
             "Blog_count": cnt("Blog"),
@@ -416,10 +427,11 @@ def main():
             "Other_count": other_count,
             "Total_Points": total,
             thresh_col: "ELIGIBLE" if total >= threshold else "BELOW",
+            "Kit_Permanent": "YES" if permanent_kit_bool else ("YES" if d.get("PurchaseProof") else "NO"),
         })
 
     with open(SUMMARY_CSV, "w", newline="", encoding="utf-8") as f:
-        fields = ["Fellow", "Github", "PurchaseProof", "Github(Project)_count", "Linkedin_count", "Blog_count", "X_count", "Workshop_count", "Other_count", "Total_Points", thresh_col]
+        fields = ["Fellow", "Github", "PurchaseProof", "Github(Project)_count", "Linkedin_count", "Blog_count", "X_count", "Workshop_count", "Other_count", "Total_Points", thresh_col, "Kit_Permanent"]
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
         w.writerows(summary_rows)
