@@ -108,7 +108,7 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-12-11 09:00 UTC - Threshold 250 - 15/69 with points_
+_Updated 2026-12-11 09:21 UTC - Threshold 250 - 16/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
@@ -125,13 +125,13 @@ _Updated 2026-12-11 09:00 UTC - Threshold 250 - 15/69 with points_
 | 11 | [Rudra Das](allocations/Rudra_Das.md) | @dengrao | YES | **100** | BELOW |
 | 12 | [Dev Kumar Singh](allocations/Dev_Kumar_Singh.md) | @2232def | YES | **90** | BELOW |
 | 13 | [ANNESTIO PIETY CASTANHA](allocations/ANNESTIO_PIETY_CASTANHA.md) | @apcetc | YES | **70** | BELOW |
-| 14 | [Shreya Veni](allocations/Shreya_Veni.md) | @concatenate-this | YES | **65** | BELOW |
-| 15 | [Veer Kishan Whabi](allocations/Veer_Kishan_Whabi.md) | @veeru24ec006 | YES | **40** | BELOW |
-| 16 | [Aaditya Goswami](allocations/Aaditya_Goswami.md) | @aadii02 | NO | **0** | BELOW |
-| 17 | [Abhishek Jain](allocations/Abhishek_Jain.md) | @abhishek261007 | NO | **0** | BELOW |
-| 18 | [Aditya Nukala](allocations/Aditya_Nukala.md) | @adikp98 | YES | **0** | BELOW |
-| 19 | [Aditya Reddy](allocations/Aditya_Reddy.md) | @aditya-1020 | NO | **0** | BELOW |
-| 20 | [Aman Sharma](allocations/Aman_Sharma.md) | @captain1508 | NO | **0** | BELOW |
+| 14 | [Arjun A](allocations/Arjun_A.md) | @arjnchrn | YES | **70** | BELOW |
+| 15 | [Shreya Veni](allocations/Shreya_Veni.md) | @concatenate-this | YES | **65** | BELOW |
+| 16 | [Veer Kishan Whabi](allocations/Veer_Kishan_Whabi.md) | @veeru24ec006 | YES | **40** | BELOW |
+| 17 | [Aaditya Goswami](allocations/Aaditya_Goswami.md) | @aadii02 | NO | **0** | BELOW |
+| 18 | [Abhishek Jain](allocations/Abhishek_Jain.md) | @abhishek261007 | NO | **0** | BELOW |
+| 19 | [Aditya Nukala](allocations/Aditya_Nukala.md) | @adikp98 | YES | **0** | BELOW |
+| 20 | [Aditya Reddy](allocations/Aditya_Reddy.md) | @aditya-1020 | NO | **0** | BELOW |
 
 _Showing top 20 of 69 - full list in [SCORES.md](SCORES.md)_
 <!-- SCORES_END -->
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-12-11 09:00 UTC — 19 approved, 1 in review_
+_Updated 2026-12-11 09:21 UTC — 20 approved, 0 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
@@ -150,6 +150,7 @@ _Updated 2026-12-11 09:00 UTC — 19 approved, 1 in review_
 | Ankit raj | Shrike-Fi Enigma — Hardware Cryptographic Enigma Simulation on ESP32 & FPGA | https://github.com/ANKITRA-J/shrikenigma |
 | Ankit raj | Shrike-Print — ESP32 Wi-Fi & Android USB-C Printing Bridge for USB-Only Printers | https://github.com/ANKITRA-J/shrike-print |
 | ANNESTIO PIETY CASTANHA | ShrikeFi 16-bit Multicycle CPU | https://github.com/apcetc/Vicharak_Campus_Fellowship_APC-/tree/main/PROJECT_1 |
+| Arjun A | maunaShrike: silent speech detection using sEMG signals on Shrike-Fi | https://github.com/arjnchrn/maunaShrike |
 | Harshit Kumar Sharma | shrike-gfx | https://github.com/harshit2387/ShrikeGFX-HDL/tree/main |
 | Nathan Mathews | Tiny ILA for Shrike | https://github.com/Deagle2/shrike-traces |
 | Nathan Mathews | Signed PicoRV32 Runner - Using EdgeLock Secure | https://github.com/Deagle2/els-runner |
@@ -166,9 +167,7 @@ _Updated 2026-12-11 09:00 UTC — 19 approved, 1 in review_
 | yatharth vishwa | KFC(kerbal flight computer) | https://github.com/yatharthvishwa/KFC |
 
 ### In Review (open PRs)
-| Fellow | Project | PR | Opened |
-|---|---|---|---|
-| Arjun A | maunaShrike : sEMG based silent speech detection on the ShrikeFi | PR #144 | 2026-12-08 |
+_None._
 
 Full list + upstream examples: [docs/PROJECTS.md](docs/PROJECTS.md)
 <!-- PROJECTS_END -->

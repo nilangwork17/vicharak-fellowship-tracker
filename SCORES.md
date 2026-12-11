@@ -1,4 +1,4 @@
-# Fellowship Scores - 2026-12-11 09:00 UTC
+# Fellowship Scores - 2026-12-11 09:21 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
@@ -17,19 +17,19 @@ Threshold: 250 (ELIGIBLE >= 250)
 | 11 | [Rudra Das](allocations/Rudra_Das.md) | @dengrao | YES | 0 | 0 | 0 | 0 | 0 | 2 | **100** | BELOW |
 | 12 | [Dev Kumar Singh](allocations/Dev_Kumar_Singh.md) | @2232def | YES | 0 | 0 | 0 | 0 | 0 | 1 | **90** | BELOW |
 | 13 | [ANNESTIO PIETY CASTANHA](allocations/ANNESTIO_PIETY_CASTANHA.md) | @apcetc | YES | 1 | 0 | 0 | 0 | 0 | 0 | **70** | BELOW |
-| 14 | [Shreya Veni](allocations/Shreya_Veni.md) | @concatenate-this | YES | 0 | 0 | 1 | 0 | 0 | 1 | **65** | BELOW |
-| 15 | [Veer Kishan Whabi](allocations/Veer_Kishan_Whabi.md) | @veeru24ec006 | YES | 0 | 0 | 0 | 1 | 0 | 0 | **40** | BELOW |
-| 16 | [Aaditya Goswami](allocations/Aaditya_Goswami.md) | @aadii02 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 17 | [Abhishek Jain](allocations/Abhishek_Jain.md) | @abhishek261007 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 18 | [Aditya Nukala](allocations/Aditya_Nukala.md) | @adikp98 | YES | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 19 | [Aditya Reddy](allocations/Aditya_Reddy.md) | @aditya-1020 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 20 | [Aman Sharma](allocations/Aman_Sharma.md) | @captain1508 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 21 | [Amrutha M](allocations/Amrutha_M.md) | @amrutham-24 | YES | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 22 | [Anandu Rajan](allocations/Anandu_Rajan.md) | @anandurajan1209 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 23 | [Anusheel Singh](allocations/Anusheel_Singh.md) | @anusheelsingh12 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 24 | [Arafat Babar](allocations/Arafat_Babar.md) | @arafatbabar | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 25 | [Arijit Ghosh](allocations/Arijit_Ghosh.md) | @ari-jit | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 26 | [Arjun A](allocations/Arjun_A.md) | @arjnchrn | YES | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 14 | [Arjun A](allocations/Arjun_A.md) | @arjnchrn | YES | 1 | 0 | 0 | 0 | 0 | 0 | **70** | BELOW |
+| 15 | [Shreya Veni](allocations/Shreya_Veni.md) | @concatenate-this | YES | 0 | 0 | 1 | 0 | 0 | 1 | **65** | BELOW |
+| 16 | [Veer Kishan Whabi](allocations/Veer_Kishan_Whabi.md) | @veeru24ec006 | YES | 0 | 0 | 0 | 1 | 0 | 0 | **40** | BELOW |
+| 17 | [Aaditya Goswami](allocations/Aaditya_Goswami.md) | @aadii02 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 18 | [Abhishek Jain](allocations/Abhishek_Jain.md) | @abhishek261007 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 19 | [Aditya Nukala](allocations/Aditya_Nukala.md) | @adikp98 | YES | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 20 | [Aditya Reddy](allocations/Aditya_Reddy.md) | @aditya-1020 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 21 | [Aman Sharma](allocations/Aman_Sharma.md) | @captain1508 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 22 | [Amrutha M](allocations/Amrutha_M.md) | @amrutham-24 | YES | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 23 | [Anandu Rajan](allocations/Anandu_Rajan.md) | @anandurajan1209 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 24 | [Anusheel Singh](allocations/Anusheel_Singh.md) | @anusheelsingh12 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 25 | [Arafat Babar](allocations/Arafat_Babar.md) | @arafatbabar | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 26 | [Arijit Ghosh](allocations/Arijit_Ghosh.md) | @ari-jit | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 27 | [Arush Dwivedi](allocations/Arush_Dwivedi.md) | @arushdwivedi11 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 28 | [Aryan Malhotra](allocations/Aryan_Malhotra.md) | @aryan514 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 29 | [Ashish Kumar Pal](allocations/Ashish_Kumar_Pal.md) | @jipal5212-wq | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
