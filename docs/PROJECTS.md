@@ -11,7 +11,7 @@ gets closed and you score 0 for it.
 > (new peripherals, real-world use, custom toolchain, your own docs) and say so
 > in the PR description.
 
-## 1. Projects already accepted in this program (19)
+## 1. Projects already accepted in this program (20)
 
 | Fellow | Project | Link |
 |---|---|---|
@@ -20,6 +20,7 @@ gets closed and you score 0 for it.
 | Ankit raj | Shrike-Fi Enigma — Hardware Cryptographic Enigma Simulation on ESP32 & FPGA | https://github.com/ANKITRA-J/shrikenigma |
 | Ankit raj | Shrike-Print — ESP32 Wi-Fi & Android USB-C Printing Bridge for USB-Only Printers | https://github.com/ANKITRA-J/shrike-print |
 | ANNESTIO PIETY CASTANHA | ShrikeFi 16-bit Multicycle CPU | https://github.com/apcetc/Vicharak_Campus_Fellowship_APC-/tree/main/PROJECT_1 |
+| Arjun A | maunaShrike: silent speech detection using sEMG signals on Shrike-Fi | https://github.com/arjnchrn/maunaShrike |
 | Harshit Kumar Sharma | shrike-gfx | https://github.com/harshit2387/ShrikeGFX-HDL/tree/main |
 | Nathan Mathews | Signed PicoRV32 Runner - Using EdgeLock Secure | https://github.com/Deagle2/els-runner |
 | Nathan Mathews | Tiny ILA for Shrike | https://github.com/Deagle2/shrike-traces |
