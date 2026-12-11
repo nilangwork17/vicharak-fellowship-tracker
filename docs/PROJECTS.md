@@ -11,7 +11,7 @@ gets closed and you score 0 for it.
 > (new peripherals, real-world use, custom toolchain, your own docs) and say so
 > in the PR description.
 
-## 1. Projects already accepted in this program (16)
+## 1. Projects already accepted in this program (17)
 
 | Fellow | Project | Link |
 |---|---|---|
@@ -30,6 +30,7 @@ gets closed and you score 0 for it.
 | Vaibhav Santosh Tiwari | Bare-Metal RP2040 Firmware for Shrike Lite (Zero SDK) | https://github.com/orignalbox/shrike-bare-metal |
 | Vaibhav Santosh Tiwari | Shrike Melody Box — FPGA Music Player with No CPU | https://github.com/orignalbox/shrike-melody-box |
 | yatharth vishwa | ESP32-AndroidHID-Agent | https://github.com/yatharthvishwa/ESP32-AndroidHID-Agent |
+| yatharth vishwa | KFC(kerbal flight computer) | https://github.com/yatharthvishwa/KFC |
 | yatharth vishwa | OTA support for ShrikeFi's FPGA | https://github.com/yatharthvishwa/ShrikeFi_FPGAOTA |
 
 *(This list is also visible in [`submissions/INDEX.md`](../submissions/INDEX.md), which regenerates on every merge.)*
