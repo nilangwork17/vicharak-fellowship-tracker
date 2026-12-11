@@ -1,10 +1,10 @@
-# Fellowship Scores - 2026-12-11 07:32 UTC
+# Fellowship Scores - 2026-12-11 09:00 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
 | Rank | Fellow | GitHub | Kit | Project | LinkedIn | Blog | X | Workshop | Other | Total | Status |
 |---:|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | 2 | 0 | 4 | 4 | 0 | 1 | **550** | ELIGIBLE |
+| 1 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | 2 | 0 | 4 | 5 | 0 | 1 | **590** | ELIGIBLE |
 | 2 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | 1 | 3 | 1 | 3 | 0 | 1 | **440** | ELIGIBLE |
 | 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | 4 | 3 | 0 | 0 | 0 | 0 | **400** | ELIGIBLE |
 | 4 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | 2 | 0 | 2 | 1 | 0 | 0 | **260** | ELIGIBLE |
